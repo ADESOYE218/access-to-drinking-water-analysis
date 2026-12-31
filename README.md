@@ -798,7 +798,7 @@ North America's average ARC was lowest across national, rural, and urban categor
 
 This may partly reflect already-high levels of access and therefore limited room for improvement.
 
----
+
 
 # SDG 6 — Clean Water and Sanitation
 
@@ -830,7 +830,6 @@ A complete assessment should consider:
 
 The ARC approach provides a useful measure of progress, but it should be combined with absolute access indicators for a more complete picture.
 
----
 
 # Tools Used
 
@@ -842,35 +841,6 @@ The project used:
 * **Data analysis techniques** — comparison, aggregation, and interpretation
 * **WHO/UNICEF JMP data** — drinking-water access estimates
 
----
-
-# Project Structure
-
-A suggested repository structure is:
-
-```text
-access-to-drinking-water-analysis/
-│
-├── data/
-│   ├── Estimates on the use of water (2000-2020).csv
-│   └── Regions.csv
-│
-├── analysis/
-│   └── Access_to_Drinking_Water_Analysis.xlsx
-│
-├── visualizations/
-│   ├── year_distribution.png
-│   ├── arc_rural_vs_urban.png
-│   └── regional_arc_analysis.png
-│
-├── README.md
-├── .gitignore
-└── LICENSE
-```
-
----
-
-# Learning Outcomes
 
 Through this project, I developed practical experience in:
 
@@ -888,7 +858,6 @@ Through this project, I developed practical experience in:
 * Connecting data analysis to the Sustainable Development Goals
 * Documenting a data-analysis project using GitHub
 
----
 
 # Limitations
 
